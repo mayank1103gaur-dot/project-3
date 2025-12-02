@@ -1,0 +1,101 @@
+
+<html>
+<head>
+  <title>My Online Store</title>
+</head>
+<body>
+
+  <!-- Header -->
+  <h1>Welcome to My Online Store</h1>
+  <p>Shop clothes, electronics, and handmade crafts.</p>
+
+  <!-- Navigation -->
+  <h2>Navigation</h2>
+  <ul>
+    <li><a href="#products">Products</a></li>
+    <li><a href="#cart">Shopping Cart</a></li>
+    <li><a href="#checkout">Checkout</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+
+  <!-- Product Pages -->
+  <h2 id="products">Products</h2>
+
+  <h3>Clothes</h3>
+  <ul>
+    <li>T-Shirt — $15 <button>Add to Cart</button></li>
+    <li>Jeans — $40 <button>Add to Cart</button></li>
+    <li>Jacket — $60 <button>Add to Cart</button></li>
+  </ul>
+
+  <h3>Electronics</h3>
+  <ul>
+    <li>Smartphone — $300 <button>Add to Cart</button></li>
+    <li>Laptop — $800 <button>Add to Cart</button></li>
+    <li>Headphones — $50 <button>Add to Cart</button></li>
+  </ul>
+
+  <h3>Handmade Crafts</h3>
+  <ul>
+    <li>Wooden Bowl — $25 <button>Add to Cart</button></li>
+    <li>Knitted Scarf — $20 <button>Add to Cart</button></li>
+    <li>Clay Vase — $30 <button>Add to Cart</button></li>
+  </ul>
+
+  <!-- Shopping Cart -->
+  <h2 id="cart">Shopping Cart</h2>
+  <p>Your selected items will appear here.</p>
+  <ul>
+    <li>T-Shirt — $15</li>
+    <li>Headphones — $50</li>
+  </ul>
+  <p>Total: $65</p>
+
+  <!-- Checkout Process -->
+  <h2 id="checkout">Checkout</h2>
+  <form action="/checkout" method="post">
+    <p>
+      <label>Name:</label><br>
+      <input type="text" name="name" required>
+    </p>
+    <p>
+      <label>Email:</label><br>
+      <input type="email" name="email" required>
+    </p>
+    <p>
+      <label>Address:</label><br>
+      <textarea name="address" rows="3" cols="40" required></textarea>
+    </p>
+    <p>
+      <label>Payment Method:</label><br>
+      <select name="payment" required>
+        <option value="">Select</option>
+        <option>Credit Card</option>
+        <option>Debit Card</option>
+        <option>PayPal</option>
+        <option>Cash on Delivery</option>
+      </select>
+    </p>
+    <p>
+      <button type="submit">Place Order</button>
+    </p>
+  </form>
+
+  <!-- Customer Reviews -->
+  <h2>Customer Reviews</h2>
+  <ol>
+    <li><b>Alice:</b> ★★★★★ — "Great quality clothes and fast delivery!"</li>
+    <li><b>Rahul:</b> ★★★★☆ — "Laptop was excellent, but shipping took a bit longer."</li>
+    <li><b>Sophia:</b> ★★★★★ — "Loved the handmade crafts, very unique."</li>
+  </ol>
+
+  <!-- Contact -->
+  <h2 id="contact">Contact</h2>
+  <p>Email: support@myonlinestXXX.XXX</p>
+  <p>Phone: +91-987654XXXX</p>
+
+  <!-- Footer -->
+  <p> 2025 My Online Store</p>
+
+</body>
+</html>
